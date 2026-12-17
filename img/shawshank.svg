@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Втеча з Шоушенка — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a26"/>
+      <stop offset="0.55" stop-color="#22384d"/>
+      <stop offset="1" stop-color="#0b1219"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d6ecff" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#7fb3ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7fb3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1219" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b1219" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Важкі хмари -->
+  <g fill="#0d1722" opacity="0.6">
+    <ellipse cx="120" cy="110" rx="170" ry="56"/>
+    <ellipse cx="420" cy="80" rx="200" ry="62"/>
+    <ellipse cx="540" cy="180" rx="140" ry="46"/>
+    <ellipse cx="60" cy="210" rx="130" ry="40"/>
+  </g>
+
+  <!-- Світло прожектора -->
+  <circle cx="300" cy="430" r="230" fill="url(#glow)"/>
+
+  <!-- Дощ -->
+  <g stroke="#cfe4ff" stroke-width="1.6" stroke-linecap="round" opacity="0.3">
+    <line x1="60" y1="40" x2="34" y2="110"/>
+    <line x1="140" y1="20" x2="112" y2="96"/>
+    <line x1="220" y1="60" x2="194" y2="130"/>
+    <line x1="300" y1="30" x2="274" y2="100"/>
+    <line x1="384" y1="70" x2="358" y2="140"/>
+    <line x1="470" y1="24" x2="444" y2="94"/>
+    <line x1="548" y1="70" x2="522" y2="140"/>
+    <line x1="100" y1="200" x2="74" y2="270"/>
+    <line x1="190" y1="170" x2="164" y2="240"/>
+    <line x1="420" y1="190" x2="394" y2="260"/>
+    <line x1="510" y1="220" x2="484" y2="290"/>
+    <line x1="560" y1="330" x2="534" y2="400"/>
+    <line x1="46" y1="350" x2="20" y2="420"/>
+    <line x1="136" y1="300" x2="110" y2="370"/>
+    <line x1="470" y1="340" x2="444" y2="410"/>
+    <line x1="70" y1="480" x2="44" y2="550"/>
+    <line x1="540" y1="490" x2="514" y2="560"/>
+    <line x1="160" y1="520" x2="134" y2="590"/>
+    <line x1="450" y1="530" x2="424" y2="600"/>
+    <line x1="250" y1="120" x2="224" y2="190"/>
+    <line x1="360" y1="130" x2="334" y2="200"/>
+  </g>
+
+  <!-- Постать із піднятими руками -->
+  <g fill="#080e15" stroke="#080e15">
+    <line x1="276" y1="462" x2="196" y2="352" stroke-width="22" stroke-linecap="round"/>
+    <line x1="324" y1="462" x2="404" y2="352" stroke-width="22" stroke-linecap="round"/>
+    <path d="M264 452 Q300 438 336 452 L324 570 L276 570 Z" stroke="none"/>
+    <line x1="291" y1="562" x2="285" y2="650" stroke-width="21" stroke-linecap="round"/>
+    <line x1="309" y1="562" x2="315" y2="650" stroke-width="21" stroke-linecap="round"/>
+    <circle cx="300" cy="424" r="24" stroke="none"/>
+  </g>
+
+  <!-- Земля та калюжа -->
+  <rect y="646" width="600" height="154" fill="#0a1118"/>
+  <ellipse cx="300" cy="654" rx="150" ry="10" fill="#cfe4ff" opacity="0.14"/>
+
+  <rect y="540" width="600" height="260" fill="url(#fade)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.62">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="706" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#7fb3ff">1994 · ДРАМА</text>
+  <text x="38" y="766" font-family="'Segoe UI', Arial, sans-serif" font-size="47" font-weight="800" letter-spacing="1" fill="#ffffff">ВТЕЧА З ШОУШЕНКА</text>
+</svg>

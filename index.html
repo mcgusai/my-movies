@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мої улюблені фільми</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ===== Шапка з якірною навігацією ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">
+        <span class="logo-icon" aria-hidden="true">🎬</span>
+        <span>Мої улюблені фільми</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навігація за жанрами">
+        <a href="#scifi">Фантастика</a>
+        <a href="#action">Екшн</a>
+        <a href="#comedy">Комедія</a>
+        <a href="#drama">Драма</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Вступний блок ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker">Кінотека на один вечір</p>
+        <h1 class="hero-title">Мої улюблені <span class="accent">фільми</span></h1>
+        <p class="hero-text">
+          Дванадцять історій, які хочеться передивлятися знову і знову:
+          від космічних подорожей і неонових перестрілок до щирого сміху
+          та сильних драм. Обери настрій — і вперед до перегляду.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scifi">Дивитися добірку</a>
+          <a class="btn btn-ghost" href="#drama">Одразу до драми</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong><span>фільмів</span></li>
+          <li><strong>4</strong><span>жанри</span></li>
+          <li><strong>8.3</strong><span>середній рейтинг</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Фантастика ===== -->
+    <section id="scifi" class="genre-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-icon" aria-hidden="true">🚀</span>
+          <div>
+            <h2 class="section-title">Фантастика</h2>
+            <p class="section-subtitle">Світи за межею уяви: космос, сни та симуляції</p>
+          </div>
+        </div>
+
+        <div class="movies-grid">
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/interstellar.svg" alt="Постер фільму «Інтерстеллар»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.7</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Інтерстеллар</h3>
+              <p class="movie-meta"><span class="movie-year">2014</span> · <span class="movie-genre">Фантастика</span></p>
+              <p class="movie-desc">
+                Колишній пілот NASA вирушає крізь червоточину, щоб знайти новий дім
+                для людства. Епічна історія про батьківську любов, час і гравітацію.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/inception.svg" alt="Постер фільму «Початок»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.8</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Початок</h3>
+              <p class="movie-meta"><span class="movie-year">2010</span> · <span class="movie-genre">Фантастика</span></p>
+              <p class="movie-desc">
+                Кобб — фахівець із викрадення ідей зі снів. Найскладніше завдання —
+                вкорінити думку, не втративши межу між сном і реальністю.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/matrix.svg" alt="Постер фільму «Матриця»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.7</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Матриця</h3>
+              <p class="movie-meta"><span class="movie-year">1999</span> · <span class="movie-genre">Фантастика</span></p>
+              <p class="movie-desc">
+                Хакер Нео дізнається, що звичний світ — лише симуляція. Йому належить
+                обрати червону пігулку й стати на бік людей у війні з машинами.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Екшн ===== -->
+    <section id="action" class="genre-section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-icon" aria-hidden="true">💥</span>
+          <div>
+            <h2 class="section-title">Екшн</h2>
+            <p class="section-subtitle">Адреналін, динаміка та незабутні герої</p>
+          </div>
+        </div>
+
+        <div class="movies-grid">
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/dark-knight.svg" alt="Постер фільму «Темний лицар»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 9.0</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Темний лицар</h3>
+              <p class="movie-meta"><span class="movie-year">2008</span> · <span class="movie-genre">Екшн</span></p>
+              <p class="movie-desc">
+                Бетмен протистоїть Джокеру — хаотичному генію злочину, який прагне
+                занурити Ґотем у паніку. Історія про ціну героїзму та межі моралі.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/john-wick.svg" alt="Постер фільму «Джон Вік»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 7.4</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Джон Вік</h3>
+              <p class="movie-meta"><span class="movie-year">2014</span> · <span class="movie-genre">Екшн</span></p>
+              <p class="movie-desc">
+                Легендарний кілер повертається до справи, щоб помститися за вбивство
+                цуценяти — останнього дарунка коханої дружини. Стильний неоновий бойовик.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/mad-max.svg" alt="Постер фільму «Шалений Макс: Дорога люті»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.1</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Шалений Макс: Дорога люті</h3>
+              <p class="movie-meta"><span class="movie-year">2015</span> · <span class="movie-genre">Екшн</span></p>
+              <p class="movie-desc">
+                У постапокаліптичній пустелі Макс і Фуріоса тікають від армії
+                Несмертного Джо. Шалені гонки, вогонь і боротьба за свободу.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Комедія ===== -->
+    <section id="comedy" class="genre-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-icon" aria-hidden="true">😄</span>
+          <div>
+            <h2 class="section-title">Комедія</h2>
+            <p class="section-subtitle">Гарний настрій гарантовано — від класики до стильної сатири</p>
+          </div>
+        </div>
+
+        <div class="movies-grid">
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/home-alone.svg" alt="Постер фільму «Сам удома»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 7.7</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Сам удома</h3>
+              <p class="movie-meta"><span class="movie-year">1990</span> · <span class="movie-genre">Комедія</span></p>
+              <p class="movie-desc">
+                Маленький Кевін залишається вдома сам на Різдво й дає відсіч двом
+                грабіжникам за допомогою хитрих пасток. Класика святкового гумору.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/the-mask.svg" alt="Постер фільму «Маска»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 6.9</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Маска</h3>
+              <p class="movie-meta"><span class="movie-year">1994</span> · <span class="movie-genre">Комедія</span></p>
+              <p class="movie-desc">
+                Невдаха-банківський службовець знаходить чарівну маску, яка перетворює
+                його на нестримного коміка з надздібностями. Вибухова комедія з Джимом Керрі.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/grand-budapest.svg" alt="Постер фільму «Ґранд Готель „Будапешт“»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.1</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Ґранд Готель «Будапешт»</h3>
+              <p class="movie-meta"><span class="movie-year">2014</span> · <span class="movie-genre">Комедія</span></p>
+              <p class="movie-desc">
+                Консьєрж Ґустав і його вірний лобі-бой Мушу опиняються в центрі
+                крадіжки безцінного полотна. Вишукана комедія Веса Андерсона.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Драма ===== -->
+    <section id="drama" class="genre-section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-icon" aria-hidden="true">🎭</span>
+          <div>
+            <h2 class="section-title">Драма</h2>
+            <p class="section-subtitle">Історії, що торкаються серця й залишаються назавжди</p>
+          </div>
+        </div>
+
+        <div class="movies-grid">
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/shawshank.svg" alt="Постер фільму «Втеча з Шоушенка»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 9.3</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Втеча з Шоушенка</h3>
+              <p class="movie-meta"><span class="movie-year">1994</span> · <span class="movie-genre">Драма</span></p>
+              <p class="movie-desc">
+                Банкір Енді Дюфрейн, несправедливо засуджений до довічного ув'язнення,
+                не втрачає надії. Історія про дружбу, терпіння та свободу.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/forrest-gump.svg" alt="Постер фільму «Форрест Ґамп»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.8</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Форрест Ґамп</h3>
+              <p class="movie-meta"><span class="movie-year">1994</span> · <span class="movie-genre">Драма</span></p>
+              <p class="movie-desc">
+                Простакуватий, але щирий Форрест випадково стає свідком ключових подій
+                американської історії. Зворушлива історія про доброту й кохання.
+              </p>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="poster-wrap">
+              <img class="movie-poster" src="img/green-mile.svg" alt="Постер фільму «Зелена миля»" width="600" height="800" loading="lazy">
+              <span class="movie-rating">★ 8.6</span>
+            </div>
+            <div class="movie-body">
+              <h3 class="movie-title">Зелена миля</h3>
+              <p class="movie-meta"><span class="movie-year">1999</span> · <span class="movie-genre">Драма</span></p>
+              <p class="movie-desc">
+                Наглядач Пол Еджком зустрічає ув'язненого з надзвичайним даром
+                зцілення. Глибока драма про добро, віру та людяність.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Підвал ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 «Мої улюблені фільми» — навчальний проєкт.</p>
+      <p>Створено з любов'ю до кіно та за допомогою ШІ.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Кнопка «Догори» ===== -->
+  <a class="back-to-top" href="#top" aria-label="Повернутися до початку сторінки">
+    <span aria-hidden="true">↑</span> Догори
+  </a>
+
+</body>
+</html>

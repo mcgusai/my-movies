@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Ґранд Готель Будапешт — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbd0da"/>
+      <stop offset="0.55" stop-color="#f4a3b8"/>
+      <stop offset="1" stop-color="#ec8aa3"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a1c36"/>
+      <stop offset="1" stop-color="#32122a"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0748f"/>
+      <stop offset="1" stop-color="#c95b7a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Готель -->
+  <g>
+    <!-- Бокові крила -->
+    <rect x="56" y="368" width="104" height="236" fill="#f7b6c6"/>
+    <rect x="440" y="368" width="104" height="236" fill="#f7b6c6"/>
+    <polygon points="48,368 108,330 168,368" fill="url(#roof)"/>
+    <polygon points="432,368 492,330 552,368" fill="url(#roof)"/>
+
+    <!-- Центральний корпус -->
+    <rect x="160" y="300" width="280" height="304" fill="#f29cb1"/>
+    <polygon points="148,300 300,206 452,300" fill="url(#roof)"/>
+    <circle cx="300" cy="204" r="18" fill="#ffd9a0"/>
+
+    <!-- Вікна бокових крил -->
+    <g fill="#7a2e4d" opacity="0.82">
+      <rect x="76" y="398" width="22" height="28" rx="3"/><rect x="118" y="398" width="22" height="28" rx="3"/>
+      <rect x="76" y="448" width="22" height="28" rx="3"/><rect x="118" y="448" width="22" height="28" rx="3"/>
+      <rect x="76" y="498" width="22" height="28" rx="3"/><rect x="118" y="498" width="22" height="28" rx="3"/>
+      <rect x="460" y="398" width="22" height="28" rx="3"/><rect x="502" y="398" width="22" height="28" rx="3"/>
+      <rect x="460" y="448" width="22" height="28" rx="3"/><rect x="502" y="448" width="22" height="28" rx="3"/>
+      <rect x="460" y="498" width="22" height="28" rx="3"/><rect x="502" y="498" width="22" height="28" rx="3"/>
+    </g>
+
+    <!-- Вікна центрального корпусу -->
+    <g fill="#7a2e4d" opacity="0.85">
+      <rect x="186" y="334" width="30" height="34" rx="3"/><rect x="240" y="334" width="30" height="34" rx="3"/><rect x="294" y="334" width="30" height="34" rx="3"/><rect x="348" y="334" width="30" height="34" rx="3"/><rect x="402" y="334" width="30" height="34" rx="3"/>
+      <rect x="186" y="386" width="30" height="34" rx="3"/><rect x="240" y="386" width="30" height="34" rx="3"/><rect x="294" y="386" width="30" height="34" rx="3"/><rect x="348" y="386" width="30" height="34" rx="3"/><rect x="402" y="386" width="30" height="34" rx="3"/>
+      <rect x="186" y="438" width="30" height="34" rx="3"/><rect x="240" y="438" width="30" height="34" rx="3"/><rect x="294" y="438" width="30" height="34" rx="3"/><rect x="348" y="438" width="30" height="34" rx="3"/><rect x="402" y="438" width="30" height="34" rx="3"/>
+      <rect x="186" y="490" width="30" height="34" rx="3"/><rect x="240" y="490" width="30" height="34" rx="3"/><rect x="348" y="490" width="30" height="34" rx="3"/><rect x="402" y="490" width="30" height="34" rx="3"/>
+    </g>
+    <!-- Світлі вікна -->
+    <g fill="#ffe2a8">
+      <rect x="294" y="438" width="30" height="34" rx="3"/>
+      <rect x="294" y="490" width="30" height="34" rx="3"/>
+      <rect x="240" y="386" width="30" height="34" rx="3" opacity="0.9"/>
+      <rect x="348" y="386" width="30" height="34" rx="3" opacity="0.9"/>
+    </g>
+
+    <!-- Вхід -->
+    <path d="M276 604 L276 556 Q300 528 324 556 L324 604 Z" fill="#4a1c36"/>
+    <rect x="252" y="538" width="96" height="10" rx="4" fill="#ffd9a0"/>
+  </g>
+
+  <rect y="612" width="600" height="188" fill="url(#band)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#4a1c36" opacity="0.7">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="664" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ffd9a0">2014 · КОМЕДІЯ</text>
+  <text x="38" y="718" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="1" fill="#ffffff">ҐРАНД ГОТЕЛЬ</text>
+  <text x="38" y="772" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="1" fill="#ffd9a0">«БУДАПЕШТ»</text>
+</svg>

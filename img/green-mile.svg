@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Зелена миля — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#03110b"/>
+      <stop offset="0.55" stop-color="#0a2a1c"/>
+      <stop offset="1" stop-color="#030d08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9ffe2" stop-opacity="0.85"/>
+      <stop offset="0.4" stop-color="#3fe08f" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0a2a1c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#b9ffd6"/>
+      <stop offset="1" stop-color="#4fe39a"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030d08" stop-opacity="0"/>
+      <stop offset="1" stop-color="#030d08" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Світло в кінці коридору -->
+  <circle cx="300" cy="392" r="270" fill="url(#glow)"/>
+
+  <!-- Перспектива коридору -->
+  <g stroke="#2c8a5f" stroke-opacity="0.5" stroke-width="3" fill="none">
+    <line x1="256" y1="326" x2="0" y2="90"/>
+    <line x1="344" y1="326" x2="600" y2="90"/>
+    <line x1="256" y1="454" x2="0" y2="690"/>
+    <line x1="344" y1="454" x2="600" y2="690"/>
+    <line x1="0" y1="230" x2="256" y2="356"/>
+    <line x1="600" y1="230" x2="344" y2="356"/>
+    <line x1="0" y1="560" x2="256" y2="436"/>
+    <line x1="600" y1="560" x2="344" y2="436"/>
+  </g>
+
+  <!-- Підлога -->
+  <polygon points="256,454 344,454 600,800 0,800" fill="#0c3524" opacity="0.85"/>
+  <polygon points="256,454 344,454 392,800 208,800" fill="#3fe08f" opacity="0.12"/>
+
+  <!-- Двері -->
+  <rect x="256" y="326" width="88" height="128" fill="url(#door)"/>
+  <rect x="256" y="326" width="88" height="128" fill="none" stroke="#eafff2" stroke-width="3" opacity="0.7"/>
+
+  <!-- Силует у дверях -->
+  <g fill="#020a06">
+    <circle cx="300" cy="372" r="14"/>
+    <path d="M266 454 C266 396 282 386 300 386 C318 386 334 396 334 454 Z"/>
+  </g>
+
+  <!-- Пилинки у світлі -->
+  <g fill="#d9ffe9">
+    <circle cx="222" cy="300" r="2.4" opacity="0.7"/>
+    <circle cx="392" cy="284" r="2" opacity="0.6"/>
+    <circle cx="170" cy="404" r="2.2" opacity="0.5"/>
+    <circle cx="444" cy="388" r="2.6" opacity="0.55"/>
+    <circle cx="348" cy="250" r="1.8" opacity="0.6"/>
+    <circle cx="256" cy="236" r="2" opacity="0.5"/>
+  </g>
+
+  <rect y="540" width="600" height="260" fill="url(#fade)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.62">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="706" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#6ee7a8">1999 · ДРАМА</text>
+  <text x="38" y="768" font-family="'Segoe UI', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="2" fill="#d7ffe8">ЗЕЛЕНА МИЛЯ</text>
+</svg>

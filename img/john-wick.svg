@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Джон Вік — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08070f"/>
+      <stop offset="0.5" stop-color="#170d22"/>
+      <stop offset="1" stop-color="#06060c"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06060c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#06060c" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Неонове боке -->
+  <g filter="url(#blur)">
+    <circle cx="96" cy="150" r="64" fill="#ff2e88" opacity="0.55"/>
+    <circle cx="500" cy="120" r="58" fill="#2ee6ff" opacity="0.5"/>
+    <circle cx="170" cy="330" r="46" fill="#9b5cff" opacity="0.55"/>
+    <circle cx="470" cy="300" r="52" fill="#ff2e88" opacity="0.45"/>
+    <circle cx="310" cy="110" r="38" fill="#ffb347" opacity="0.4"/>
+    <circle cx="544" cy="440" r="40" fill="#2ee6ff" opacity="0.4"/>
+    <circle cx="60" cy="470" r="42" fill="#9b5cff" opacity="0.4"/>
+  </g>
+
+  <!-- Неонові вертикальні лінії -->
+  <g opacity="0.5">
+    <rect x="126" y="0" width="3" height="520" fill="#ff2e88" opacity="0.5"/>
+    <rect x="472" y="0" width="3" height="520" fill="#2ee6ff" opacity="0.5"/>
+    <rect x="40" y="0" width="2" height="520" fill="#9b5cff" opacity="0.5"/>
+    <rect x="558" y="0" width="2" height="520" fill="#ff2e88" opacity="0.4"/>
+  </g>
+
+  <!-- Силует у костюмі -->
+  <g>
+    <circle cx="300" cy="452" r="46" fill="#05050a"/>
+    <path d="M300 492 C222 492 176 560 162 800 L438 800 C424 560 378 492 300 492 Z" fill="#05050a"/>
+    <polygon points="280,500 320,500 300,574" fill="#eceef4"/>
+    <polygon points="294,512 306,512 303,566 300,588 297,566" fill="#c1121f"/>
+  </g>
+
+  <rect y="520" width="600" height="280" fill="url(#fade)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.62">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="706" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ff5c9a">2014 · ЕКШН</text>
+  <text x="38" y="770" font-family="'Segoe UI', Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="2" fill="#ffffff">ДЖОН ВІК</text>
+</svg>

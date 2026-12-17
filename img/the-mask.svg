@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Маска — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe45c"/>
+      <stop offset="0.6" stop-color="#ffc300"/>
+      <stop offset="1" stop-color="#ff9d0a"/>
+    </linearGradient>
+    <radialGradient id="mask" cx="0.38" cy="0.28" r="0.9">
+      <stop offset="0" stop-color="#3fe08f"/>
+      <stop offset="0.55" stop-color="#12a866"/>
+      <stop offset="1" stop-color="#077a4a"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b3d2b"/>
+      <stop offset="1" stop-color="#062a1e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Промені -->
+  <g fill="#ffffff" opacity="0.16">
+    <polygon points="300 300 60 0 160 0"/>
+    <polygon points="300 300 430 0 520 0"/>
+    <polygon points="300 300 600 150 600 240"/>
+    <polygon points="300 300 0 170 0 250"/>
+  </g>
+
+  <!-- Маска -->
+  <g transform="rotate(-7 300 330)">
+    <ellipse cx="300" cy="330" rx="152" ry="188" fill="url(#mask)"/>
+    <ellipse cx="300" cy="330" rx="152" ry="188" fill="none" stroke="#065c38" stroke-width="8"/>
+    <!-- Брови -->
+    <path d="M196 252 Q244 222 292 254" fill="none" stroke="#063d27" stroke-width="14" stroke-linecap="round"/>
+    <path d="M308 254 Q356 222 404 252" fill="none" stroke="#063d27" stroke-width="14" stroke-linecap="round"/>
+    <!-- Очі -->
+    <ellipse cx="244" cy="306" rx="40" ry="26" fill="#ffffff"/>
+    <ellipse cx="356" cy="306" rx="40" ry="26" fill="#ffffff"/>
+    <circle cx="250" cy="308" r="13" fill="#0a0a0a"/>
+    <circle cx="350" cy="308" r="13" fill="#0a0a0a"/>
+    <!-- Усмішка -->
+    <path d="M188 382 Q300 512 412 382 Q300 448 188 382 Z" fill="#ffffff" stroke="#065c38" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M222 408 Q300 470 378 408" fill="none" stroke="#12a866" stroke-width="5" opacity="0.55"/>
+  </g>
+
+  <!-- Декоративні зірочки -->
+  <g fill="#0b3d2b" opacity="0.75">
+    <polygon points="84,140 92,160 112,162 97,176 101,196 84,186 67,196 71,176 56,162 76,160"/>
+    <polygon points="520,116 526,131 542,133 530,144 533,160 520,152 507,160 510,144 498,133 514,131"/>
+  </g>
+
+  <rect y="620" width="600" height="180" fill="url(#band)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#0b3d2b" opacity="0.75">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="676" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ffd60a">1994 · КОМЕДІЯ</text>
+  <text x="38" y="760" font-family="'Segoe UI', Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="8" fill="#ffffff">МАСКА</text>
+</svg>

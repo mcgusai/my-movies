@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Сам удома — постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071733"/>
+      <stop offset="0.55" stop-color="#153a68"/>
+      <stop offset="1" stop-color="#28598e"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe8a3" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffe8a3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="win" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#fff0b8"/>
+      <stop offset="1" stop-color="#ffc94a"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a1c3a" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a1c3a" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Місяць -->
+  <circle cx="474" cy="140" r="92" fill="url(#moonGlow)"/>
+  <circle cx="474" cy="140" r="46" fill="#ffe8a3"/>
+
+  <!-- Сніжинки -->
+  <g fill="#ffffff">
+    <circle cx="58" cy="96" r="3" opacity="0.85"/>
+    <circle cx="150" cy="160" r="2.2" opacity="0.7"/>
+    <circle cx="238" cy="84" r="2.8" opacity="0.8"/>
+    <circle cx="332" cy="150" r="2" opacity="0.65"/>
+    <circle cx="396" cy="86" r="3.2" opacity="0.8"/>
+    <circle cx="540" cy="212" r="2.6" opacity="0.75"/>
+    <circle cx="88" cy="250" r="2.2" opacity="0.6"/>
+    <circle cx="188" cy="300" r="2.8" opacity="0.65"/>
+    <circle cx="468" cy="316" r="2.4" opacity="0.6"/>
+    <circle cx="42" cy="390" r="2.6" opacity="0.55"/>
+    <circle cx="560" cy="392" r="2.8" opacity="0.55"/>
+    <circle cx="128" cy="360" r="1.8" opacity="0.55"/>
+    <circle cx="516" cy="86" r="2" opacity="0.7"/>
+    <circle cx="284" cy="212" r="1.8" opacity="0.5"/>
+  </g>
+
+  <!-- Будинок -->
+  <g>
+    <rect x="352" y="330" width="34" height="86" fill="#6e2c28"/>
+    <rect x="348" y="322" width="42" height="12" rx="4" fill="#e9f2fc"/>
+    <rect x="178" y="456" width="244" height="184" fill="#8a3a31"/>
+    <polygon points="154,468 300,352 446,468" fill="#e9f2fc"/>
+    <polygon points="154,468 300,352 446,468" fill="none" stroke="#b9d2ea" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Вікна -->
+    <rect x="206" y="494" width="46" height="52" rx="3" fill="url(#win)"/>
+    <rect x="277" y="494" width="46" height="52" rx="3" fill="url(#win)"/>
+    <rect x="348" y="494" width="46" height="52" rx="3" fill="url(#win)"/>
+    <rect x="206" y="568" width="46" height="52" rx="3" fill="url(#win)"/>
+    <rect x="348" y="568" width="46" height="52" rx="3" fill="url(#win)"/>
+    <g stroke="#8a3a31" stroke-width="4">
+      <line x1="229" y1="494" x2="229" y2="546"/>
+      <line x1="300" y1="494" x2="300" y2="546"/>
+      <line x1="371" y1="494" x2="371" y2="546"/>
+      <line x1="229" y1="568" x2="229" y2="620"/>
+      <line x1="371" y1="568" x2="371" y2="620"/>
+      <line x1="206" y1="520" x2="252" y2="520"/>
+      <line x1="277" y1="520" x2="323" y2="520"/>
+      <line x1="348" y1="520" x2="394" y2="520"/>
+      <line x1="206" y1="594" x2="252" y2="594"/>
+      <line x1="348" y1="594" x2="394" y2="594"/>
+    </g>
+    <!-- Двері -->
+    <rect x="282" y="566" width="36" height="74" rx="3" fill="#4a1f1a"/>
+    <circle cx="310" cy="604" r="3" fill="#ffd166"/>
+  </g>
+
+  <!-- Снігові замети -->
+  <path d="M0 640 C90 600 190 628 300 640 C420 654 500 610 600 632 L600 800 L0 800 Z" fill="#e9f2fc"/>
+  <path d="M0 690 C140 660 260 700 420 688 C500 682 560 670 600 676 L600 800 L0 800 Z" fill="#c9dcef"/>
+
+  <rect y="560" width="600" height="240" fill="url(#fade)"/>
+
+  <text x="40" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.62">МОЇ УЛЮБЛЕНІ ФІЛЬМИ</text>
+
+  <text x="40" y="706" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3" fill="#ffd166">1990 · КОМЕДІЯ</text>
+  <text x="38" y="768" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="2" fill="#ffffff">САМ УДОМА</text>
+</svg>
